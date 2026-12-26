@@ -1,0 +1,5 @@
+# 01a • Đăng nhập Google bằng Authenticator
+
+Tích hợp từ skill-dang-nhap-google-2fa.md theo phương án chủ kênh chốt về bảo mật. Nếu phiên đúng đang còn, sử dụng ngay. Chỉ làm trên trang đăng nhập chính thức của Google trong Cloud 1 đã giao. Chủ tài khoản dùng trình quản lý mật khẩu tích hợp nếu đã cấu hình hoặc tự nhập trong màn hình tiếp quản. Không yêu cầu gửi mật khẩu qua chat.
+
+Khi gặp bước xác minh, chọn Thử cách khác rồi Google Authenticator nếu có. Chủ tài khoản nhập mã 6 chữ số hiện thời từ Authenticator hoặc tự điền qua kho riêng được nền tảng hỗ trợ. Không đưa khóa khởi tạo, QR hoặc mã xác minh tới trang trung gian hay vào prompt, log, bản chụp, file ca. Nếu mã vừa hết hạn, chờ mã kế và kiểm tra giờ tự động trên thiết bị. Nếu thất bại lần nữa, có cảnh báo hoặc không có Authenticator, dừng tại WAIT_LOGIN và báo đúng màn hình. Không tự đổi sang SMS, email hay nút xác nhận điện thoại. TikTok luôn dùng chủ tài khoản tiếp quản khi cần đăng nhập. Kiểm đúng tài khoản sau khi trả quyền rồi nối tiếp bước cũ.

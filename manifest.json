@@ -1,0 +1,161 @@
+{
+  "name": "MA2",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 269,
+      "sha256": "cbbe80121b77605012b2dbcdb0b67b76f7c438962db15465dc344de95aeef728"
+    },
+    "Animation Affiliate 6.2.zip": {
+      "bytes": 6165890,
+      "sha256": "2835b70e5b16e8cf1cadcbbb0c385cfa4a258295024a92da7fe382bde16811bd"
+    },
+    "muse/00_pham-vi.md": {
+      "bytes": 1104,
+      "sha256": "49bd2663598331911847d12ecd1ec364d979333f1ce9dff822c4271bdd826e95"
+    },
+    "muse/01_cloud.md": {
+      "bytes": 2585,
+      "sha256": "530f71efa8df61ae8bb042893a9fa200e7a4510b99e10d731cb65b655ae4535e"
+    },
+    "muse/01a_google-2fa.md": {
+      "bytes": 1308,
+      "sha256": "4d05db2e2c3c326d5e69f2ad8e5df6f5a578d91c7f433a101e5c2b6d820aa19c"
+    },
+    "muse/02_drive.md": {
+      "bytes": 3250,
+      "sha256": "addb1e2fa2f37bf42110a18df7e2406f3c1ee89ae0f24b21e266b627cb71603f"
+    },
+    "muse/03_remote.md": {
+      "bytes": 2373,
+      "sha256": "660578a5c4b6b075ecb416d4e2e427c42ccf63004ac1ecce3157ddb339cc3595"
+    },
+    "muse/04_humanizer.md": {
+      "bytes": 1095,
+      "sha256": "addc172a0afe5141ddb07206ce0f4836465a0e50dc4fecb26b84262c159f5af5"
+    },
+    "muse/05_dieu-phoi.md": {
+      "bytes": 5340,
+      "sha256": "f285acc483a544ce70e80024ca6c8aa5945eb9560c4ff4f3dd2c13175ec5358b"
+    },
+    "muse/06_nghien-cuu.md": {
+      "bytes": 3410,
+      "sha256": "b36cfd76c2e498ccb2d1781a83bff6defba01406ee91a074f70f6af545a17b14"
+    },
+    "muse/07_kich-ban.md": {
+      "bytes": 4538,
+      "sha256": "fa9b612f2ff7666ffd5aa944f60bf9740a804824615e71fe41b1e32fb840e603"
+    },
+    "muse/08_remote-drive.md": {
+      "bytes": 5496,
+      "sha256": "f9fbb1f6056f31f7429c96c1ddaf51eeb2b75f16f39a31c1384a6cb142c0ed6c"
+    },
+    "muse/bang-gia-muse-ai.md": {
+      "bytes": 1777,
+      "sha256": "b2197b929fff9105e0a32804827ea72093ec8caeef24bab3b3b920a2d3ac92fa"
+    },
+    "muse/index.json": {
+      "bytes": 556,
+      "sha256": "2c5e21601dca5b88dc4d71d325baa4d46de4c2e37798360cb08277f1bb3f37d5"
+    },
+    "muse/lich-su-tin.md": {
+      "bytes": 1408,
+      "sha256": "50e7a3b9b8dc009ca469a07859dce10cd0e5df802eb67db9be3508f1519f681a"
+    },
+    "MUSE.md": {
+      "bytes": 42319,
+      "sha256": "53dbc0a8de5cc7fd6b9418d354f9d3679acecb6c2d27ef5915e8a7552079ad79"
+    },
+    "README.md": {
+      "bytes": 5295,
+      "sha256": "80ab5eb3c36a73554215b8aab44bea846c484db6f94e807566364cbfe0b42747"
+    },
+    "remote/AGENTS.md": {
+      "bytes": 4219,
+      "sha256": "1678ef0ee00dadb02d5568e3722a7477758da8777d862c56df58e25bafc164d4"
+    },
+    "remote/bootstrap.ps1": {
+      "bytes": 1582,
+      "sha256": "dc496eee79a2fc3e80c25b84f3cd5982a8445b240337bc6a2cf6fc7bee06cb65"
+    },
+    "remote/job.py": {
+      "bytes": 5322,
+      "sha256": "0823e5d9141379b9608d5ac06220a8fe68cbbee1f811e8862be50a521a4f0f5d"
+    },
+    "remote/setup.py": {
+      "bytes": 4089,
+      "sha256": "3523195532f9a6507ecf4ae226d93f9969440bd64de967397bd9572f96fd720e"
+    },
+    "SETUP-MA2.cmd": {
+      "bytes": 187,
+      "sha256": "2807876c9079838bbf4e826edcda2af05137e692d8d4a5f8eca19af7c98d1150"
+    },
+    "SKILL.md": {
+      "bytes": 1658,
+      "sha256": "ffe1028fdcadaccd70329f1b0d91fcf8337f8325b802b3068c01689fbcee002b"
+    },
+    "templates/ca.json": {
+      "bytes": 748,
+      "sha256": "a25f972084bd162d0880a5d1d257779224d22a500cfa6a325612c7a41478b7d7"
+    },
+    "templates/Humanizer.txt": {
+      "bytes": 1343,
+      "sha256": "667cad060a7a487b66f98c1b8bf136b3789553dbecce8e6e77a17ce1a2080c19"
+    },
+    "VERSION.txt": {
+      "bytes": 72,
+      "sha256": "8688992d94a0836a72ff1a865d42f90a5e3c4c86e8461a738f2deb6d6bd6305c"
+    },
+    "VoxCPM2/model/audiovae.pth": {
+      "bytes": 376951122,
+      "sha256": "94b5d51e107e0507d4acc976cfdadb64edd6fd06d1f751dadbf2fd1594274bf1"
+    },
+    "VoxCPM2/model/config.json": {
+      "bytes": 4336,
+      "sha256": "405f0dcd92f7feba6011ed4eac5c8d4f74cba9712f07fd5cfa3063bbdd95402c"
+    },
+    "VoxCPM2/model/model.safetensors": {
+      "bytes": 4580080592,
+      "sha256": "f7f964cfa9da23653baec6e6f7750719977ad944ed9f95fe52fe3a620506891d"
+    },
+    "VoxCPM2/model/README.md": {
+      "bytes": 7903,
+      "sha256": "feb850b390aa5051b81cbdc73b048361273552f003dd386b4da9c39ec9b6f055"
+    },
+    "VoxCPM2/model/special_tokens_map.json": {
+      "bytes": 1632,
+      "sha256": "068594063e37662c02b21acf42ebb334ef6a74fb810e68a2368f88f08351de76"
+    },
+    "VoxCPM2/model/tokenization_voxcpm2.py": {
+      "bytes": 2895,
+      "sha256": "84489ea32b6ee0cae22ed5480cacb6df85c46624c3119be9a2021c3649a12729"
+    },
+    "VoxCPM2/model/tokenizer.json": {
+      "bytes": 3676772,
+      "sha256": "f8984687e4a92a3503d521396d454b7d68e9fdaab2a0288eb3536c7c1aa4bc20"
+    },
+    "VoxCPM2/model/tokenizer_config.json": {
+      "bytes": 5059,
+      "sha256": "e78a3ebb48a0b9437efd1823b6b726c823da89e49dd8bcc90c02419d9baa772b"
+    },
+    "VoxCPM2/references/nam51.wav": {
+      "bytes": 737324,
+      "sha256": "f1367541aefcb615a0b7d56f852b72f5b6888eabe3d11e7e5fb30f5888dbdcf8"
+    },
+    "VoxCPM2/vendor/LICENSE": {
+      "bytes": 11298,
+      "sha256": "4f10acc209addacfad28293315c74c4cd648f771ee1263a748f1781d1e0265e4"
+    },
+    "VoxCPM2/vendor/voxcpm-2.0.3-py3-none-any.whl": {
+      "bytes": 88270,
+      "sha256": "24da58a30d094a9e9a7ead450ae9cffda0d31eaeba620b61ad99179dd87e486b"
+    },
+    ".gitattributes": {
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    ".gitignore": {
+      "bytes": 41,
+      "sha256": "e20abf98a820114134fc52cb5c29ada0675a32276388b27ef6b9b45715173f75"
+    }
+  }
+}

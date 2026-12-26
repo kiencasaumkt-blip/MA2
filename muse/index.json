@@ -1,0 +1,23 @@
+{
+  "name": "MA2",
+  "version": "1.0",
+  "renderer": "Animation Affiliate 6.2",
+  "mode": "DRIVE_ONLY",
+  "modules": [
+    "muse/00_pham-vi.md",
+    "muse/01_cloud.md",
+    "muse/01a_google-2fa.md",
+    "muse/02_drive.md",
+    "muse/03_remote.md",
+    "muse/04_humanizer.md",
+    "muse/05_dieu-phoi.md",
+    "muse/06_nghien-cuu.md",
+    "muse/07_kich-ban.md",
+    "muse/08_remote-drive.md",
+    "muse/bang-gia-muse-ai.md",
+    "muse/lich-su-tin.md",
+    "templates/Humanizer.txt",
+    "templates/ca.json",
+    "remote/AGENTS.md"
+  ]
+}

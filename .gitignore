@@ -1,0 +1,4 @@
+/VoxCPM2/model/
+*.part
+__pycache__/
+.env
