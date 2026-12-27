@@ -1,0 +1,15 @@
+{
+  "job": "DEMO",
+  "revision": "r01",
+  "request_sha256": "REPLACE",
+  "assets": [
+    {
+      "id": "OBJ01",
+      "origin": "MUSE_CHAT",
+      "source": "REPLACE_DRIVE_ID",
+      "rights": "REPLACE",
+      "qc": false,
+      "sha256": "REPLACE"
+    }
+  ]
+}

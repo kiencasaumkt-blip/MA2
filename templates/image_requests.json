@@ -1,0 +1,21 @@
+{
+  "job": "DEMO",
+  "revision": "r01",
+  "voice_sha256": "REPLACE",
+  "assets": [
+    {
+      "id": "OBJ01",
+      "beat": "b02",
+      "role": "brush",
+      "width": 1024,
+      "height": 1024,
+      "alpha": true,
+      "anchor": [
+        0.18,
+        0.25
+      ],
+      "reference": "refs/brush.png",
+      "prompt": "Một bàn chải nghiêng sang trái, đầu lông hướng xuống, viền gọn, đủ lề, nền trong suốt, không chữ."
+    }
+  ]
+}

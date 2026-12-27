@@ -17,7 +17,7 @@ Chỉ đưa tóm tắt B2 và hàng sản phẩm đã chọn, không đưa lịc
 
 Đọc thử. Giữ câu nói tự nhiên, có câu ngắn và khoảng nghỉ. 0–3 giây mở vấn đề và cho thấy kết quả, 3–22 giây chứng minh, 22–32 giây ứng dụng, phần cuối nối gói và CTA. Điều chỉnh theo thời lượng thật. Tự sửa dữ kiện, cách đọc số và tên sản phẩm ngay tại đây. Nếu người dùng giao lời nguyên văn, giữ đúng phạm vi sửa họ cho phép. Chuyển nguyên văn bản cuối sang 08. Không yêu cầu thêm một vòng phê duyệt.
 
-## Giao lời cho Animation Affiliate 6.2
+## Giao lời cho Animation Affiliate 6.3
 
 Gửi lời sạch đã xác minh, các dữ kiện khóa và chỉ dẫn diễn riêng. Chọn một tình huống để bật giọng ngay đầu, hỏi vặn hoặc gằn vào lỗi, hạ nhịp ở bước giải thích và chốt rõ hành động. Không trộn thẻ giọng vào caption. Nếu chủ kênh chốt nguyên văn, ba lần thử chỉ được đổi cách diễn. Không tự thêm ưu đãi hoặc đổi giá.
 

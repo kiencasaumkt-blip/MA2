@@ -1,9 +1,9 @@
 {
-  "name": "MA2",
+  "name": "MA2 2.0 (muse)",
   "files": {
     "AGENTS.md": {
-      "bytes": 269,
-      "sha256": "cbbe80121b77605012b2dbcdb0b67b76f7c438962db15465dc344de95aeef728"
+      "bytes": 7348,
+      "sha256": "0dc204029888b431f23bb37740968d2a536d9ad8f57e86ef00b20f0da086702c"
     },
     "Animation Affiliate 6.2.zip": {
       "bytes": 6165890,
@@ -14,8 +14,8 @@
       "sha256": "49bd2663598331911847d12ecd1ec364d979333f1ce9dff822c4271bdd826e95"
     },
     "muse/01_cloud.md": {
-      "bytes": 2585,
-      "sha256": "530f71efa8df61ae8bb042893a9fa200e7a4510b99e10d731cb65b655ae4535e"
+      "bytes": 2538,
+      "sha256": "93a351b6f664fb03a18cb912fefbcc6e4a6a61ca3c88fea848f672dd5ed32935"
     },
     "muse/01a_google-2fa.md": {
       "bytes": 1308,
@@ -26,72 +26,72 @@
       "sha256": "addb1e2fa2f37bf42110a18df7e2406f3c1ee89ae0f24b21e266b627cb71603f"
     },
     "muse/03_remote.md": {
-      "bytes": 2373,
-      "sha256": "660578a5c4b6b075ecb416d4e2e427c42ccf63004ac1ecce3157ddb339cc3595"
+      "bytes": 2438,
+      "sha256": "b9fed3a0ec5e936aa71c6ed09565e899c68c90660be6ae45dbbb4444dc75dfc6"
     },
     "muse/04_humanizer.md": {
-      "bytes": 1095,
-      "sha256": "addc172a0afe5141ddb07206ce0f4836465a0e50dc4fecb26b84262c159f5af5"
+      "bytes": 1114,
+      "sha256": "ba25b570932445b5bd66a19a04688152a6fc3512473621990c598e10e922586e"
     },
     "muse/05_dieu-phoi.md": {
-      "bytes": 5340,
-      "sha256": "f285acc483a544ce70e80024ca6c8aa5945eb9560c4ff4f3dd2c13175ec5358b"
+      "bytes": 5311,
+      "sha256": "27844ca84736fd7c413d3f114bbdfc3b3b5e66c45a451cb7697df0f68aa0c08d"
     },
     "muse/06_nghien-cuu.md": {
       "bytes": 3410,
-      "sha256": "b36cfd76c2e498ccb2d1781a83bff6defba01406ee91a074f70f6af545a17b14"
+      "sha256": "6df79c767a5212a227c5f37b790bc91b0bccba31a28790b4eb50cb94540b2969"
     },
     "muse/07_kich-ban.md": {
       "bytes": 4538,
-      "sha256": "fa9b612f2ff7666ffd5aa944f60bf9740a804824615e71fe41b1e32fb840e603"
+      "sha256": "b6b9d349d5a9f38889298ef62657ab8ddc5642e05aadabe8d7948f56938f4bbf"
     },
     "muse/08_remote-drive.md": {
-      "bytes": 5496,
-      "sha256": "f9fbb1f6056f31f7429c96c1ddaf51eeb2b75f16f39a31c1384a6cb142c0ed6c"
+      "bytes": 4836,
+      "sha256": "b53fad2107c2d19ed7f9e980c07c7472e41b2c77fcdf25036d76d49461eeda69"
     },
     "muse/bang-gia-muse-ai.md": {
       "bytes": 1777,
       "sha256": "b2197b929fff9105e0a32804827ea72093ec8caeef24bab3b3b920a2d3ac92fa"
     },
     "muse/index.json": {
-      "bytes": 556,
-      "sha256": "2c5e21601dca5b88dc4d71d325baa4d46de4c2e37798360cb08277f1bb3f37d5"
+      "bytes": 687,
+      "sha256": "1bfe4d3743568be1004c823d9f3f6b8d2c0e025b426f14f94790dcc2e664f0c6"
     },
     "muse/lich-su-tin.md": {
       "bytes": 1408,
       "sha256": "50e7a3b9b8dc009ca469a07859dce10cd0e5df802eb67db9be3508f1519f681a"
     },
     "MUSE.md": {
-      "bytes": 42319,
-      "sha256": "53dbc0a8de5cc7fd6b9418d354f9d3679acecb6c2d27ef5915e8a7552079ad79"
+      "bytes": 49013,
+      "sha256": "68e6d4f7b664378cadcdf36b6c3af3c993afadcf699431dac000d0e7d574b583"
     },
     "README.md": {
-      "bytes": 5295,
-      "sha256": "80ab5eb3c36a73554215b8aab44bea846c484db6f94e807566364cbfe0b42747"
+      "bytes": 12771,
+      "sha256": "d75946c77faac2f60c8a823bbb258273191580378226f1d09a90af09a53e1f60"
     },
     "remote/AGENTS.md": {
-      "bytes": 4219,
-      "sha256": "1678ef0ee00dadb02d5568e3722a7477758da8777d862c56df58e25bafc164d4"
+      "bytes": 11393,
+      "sha256": "88602fa66a13d7bf52633b1ef6544989640e636c91ec4c1147ac970e2ee26295"
     },
     "remote/bootstrap.ps1": {
       "bytes": 1582,
       "sha256": "dc496eee79a2fc3e80c25b84f3cd5982a8445b240337bc6a2cf6fc7bee06cb65"
     },
     "remote/job.py": {
-      "bytes": 5322,
-      "sha256": "0823e5d9141379b9608d5ac06220a8fe68cbbee1f811e8862be50a521a4f0f5d"
+      "bytes": 6130,
+      "sha256": "2fed2124bf1d47e54d8c864dc012a9371c88641c39e6bb37a29d99a894f27c66"
     },
     "remote/setup.py": {
-      "bytes": 4089,
-      "sha256": "3523195532f9a6507ecf4ae226d93f9969440bd64de967397bd9572f96fd720e"
+      "bytes": 4515,
+      "sha256": "c3dd401ec45b353e090d3961bd6333abf7ba2ea844cd54cf6c150adbd0752e50"
     },
     "SETUP-MA2.cmd": {
       "bytes": 143,
       "sha256": "1fbc2f7fbcd3a2770582abfc32a39590e35c0241cdf2430bcfca8fb993706ca1"
     },
     "SKILL.md": {
-      "bytes": 1658,
-      "sha256": "ffe1028fdcadaccd70329f1b0d91fcf8337f8325b802b3068c01689fbcee002b"
+      "bytes": 8909,
+      "sha256": "c8090fdaacbea75818a611deed462dae7f8c1c84853104404a8c231858f0bc29"
     },
     "templates/ca.json": {
       "bytes": 748,
@@ -102,8 +102,8 @@
       "sha256": "667cad060a7a487b66f98c1b8bf136b3789553dbecce8e6e77a17ce1a2080c19"
     },
     "VERSION.txt": {
-      "bytes": 72,
-      "sha256": "8688992d94a0836a72ff1a865d42f90a5e3c4c86e8461a738f2deb6d6bd6305c"
+      "bytes": 78,
+      "sha256": "7e61cfc23ab53ee0bd42163913bb33974433350c50b56b27bd4a4a59a19c1db7"
     },
     "VoxCPM2/model/audiovae.pth": {
       "bytes": 376951122,
@@ -156,6 +156,30 @@
     ".gitignore": {
       "bytes": 41,
       "sha256": "e20abf98a820114134fc52cb5c29ada0675a32276388b27ef6b9b45715173f75"
+    },
+    "Animation Affiliate 6.3.zip": {
+      "bytes": 6169755,
+      "sha256": "b81444b5ef56c8f145e2679a5988f82355834ab5e47bec8ef01b621a8d58b84a"
+    },
+    "muse/09_muse-images.md": {
+      "bytes": 7077,
+      "sha256": "8e462c99ec0aaabd213b4ba826439ac228bf71b71af6a77221130082e416cf9a"
+    },
+    "remote/images.py": {
+      "bytes": 1902,
+      "sha256": "1bcb6d0067f723da4669b8d53c1bcfe00e1fe2f90b9d3edc401557846c82dc44"
+    },
+    "remote/test_images.py": {
+      "bytes": 2055,
+      "sha256": "94f4e8cf848677567551978f2568d4e25695ec7cfbb46110991de5e183289eca"
+    },
+    "templates/image_manifest.json": {
+      "bytes": 261,
+      "sha256": "9fb378fe42796d758d4a376061d01266a3fde2e7cb12af1241017a4a580f3cc7"
+    },
+    "templates/image_requests.json": {
+      "bytes": 469,
+      "sha256": "d62d2443654717709bc2235777fc98455aeca4c8d0623dd8e0184bed0193132a"
     }
   }
 }

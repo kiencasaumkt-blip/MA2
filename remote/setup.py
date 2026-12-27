@@ -1,8 +1,8 @@
 from pathlib import Path as P
 import hashlib,json,os,shutil,subprocess as sp,sys,venv,zipfile
 BASE=P(__file__).resolve().parents[1]
-ROOT=P(os.environ.get('LOCALAPPDATA',str(P.home())))/'MA2'
-NAME='animation-affiliate-6-2'
+ROOT=P(os.environ.get('LOCALAPPDATA',str(P.home())))/'MA2-muse'
+NAME='animation-affiliate-6-3'
 SKILL=ROOT/'renderer'/'.agents'/'skills'/NAME
 PY=ROOT/'env'/'Scripts'/'python.exe'
 REV='7936080b41163874f38610f46f438e2c0757f9fd'
@@ -19,6 +19,12 @@ def install():
  for rel,item in manifest['files'].items():
   f=BASE/rel
   if rel.startswith('VoxCPM2/model/') and not f.exists():
+   old=ROOT.parent/'MA2'/'hf'/'hub'/'models--openbmb--VoxCPM2'/'snapshots'/REV/f.name
+   if old.is_file() and old.stat().st_size==item['bytes'] and sha(old)==item['sha256']:
+    f.parent.mkdir(parents=True,exist_ok=True)
+    try:os.link(old,f)
+    except OSError:shutil.copyfile(old,f)
+  if rel.startswith('VoxCPM2/model/') and not f.exists():
    from urllib.request import urlopen,Request
    f.parent.mkdir(parents=True,exist_ok=True)
    tmp=f.with_name(f.name+'.part')
@@ -32,7 +38,7 @@ def install():
    tmp.replace(f)
   if not f.is_file() or f.stat().st_size!=item['bytes'] or sha(f)!=item['sha256']:raise ValueError('Missing or changed file: '+rel)
  ROOT.mkdir(parents=True,exist_ok=True)
- with zipfile.ZipFile(BASE/'Animation Affiliate 6.2.zip') as z:
+ with zipfile.ZipFile(BASE/'Animation Affiliate 6.3.zip') as z:
   for n in z.namelist():
    if not n.startswith(NAME+'/'):continue
    dest=SKILL.parent/n
@@ -57,7 +63,8 @@ def install():
  run(PY,SKILL/'scripts/setup.py',ROOT/'engine','--prepare')
  run(ROOT/'engine/node_modules/.bin/seek2mp4.cmd','setup','--json')
  (ROOT/'renderer/AGENTS.md').write_text((BASE/'remote/AGENTS.md').read_text('utf-8-sig'),'utf8')
+ shutil.copyfile(BASE/'remote/images.py',ROOT/'images.py')
  shutil.copyfile(BASE/'remote/job.py',ROOT/'job.py')
  shutil.copyfile(BASE/'remote/setup.py',ROOT/'setup.py')
- print('Engine installed. Check fonts, connection and Flow separately.',SKILL,ROOT,sep='\n')
+ print('Engine installed. Check fonts, connection and MUSE trong chính chat separately.',SKILL,ROOT,sep='\n')
 if __name__=='__main__':install()

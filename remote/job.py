@@ -18,7 +18,7 @@ def filename(product,slot):
  return name+'-'+str(int(m[1]))+'h'+(m[2] if m[2] not in [None,'00'] else '')+'.mp4'
 def main():
  p=argparse.ArgumentParser()
- p.add_argument('op',choices=['init','status','voice','words','render','review','approve'])
+ p.add_argument('op',choices=['init','status','voice','words','request-images','accept-images','render','review','approve'])
  p.add_argument('job');p.add_argument('--product');p.add_argument('--slot');p.add_argument('--ref');p.add_argument('--message');p.add_argument('--reason');p.add_argument('--cpu',action='store_true')
  a=p.parse_args()
  if not re.fullmatch(r'[A-Za-z0-9_-]{1,68}',a.job):p.error('Use a stable ASCII job ID')
@@ -48,7 +48,19 @@ def main():
   if d['status']!='WAIT_APPROVAL' or a.message!=exact or not a.ref or any(q['ref']==a.ref for q in d['approvals']):p.error('Need a fresh explicit owner message for this job and failed revision')
   d['approvals'].append(dict(ref=a.ref,failed=rev,at=now()))
   mark('PREP',rev=d['rev']+1,reason='',result=None);return
- if d['status']!='PREP':p.error('Read status. No duplicate operation allowed.')
+ import images
+ if a.op=='request-images' and d['status'] in ('PREP','WAITING_FOR_MUSE_IMAGES','IMAGES_READY'):
+  sig,_=images.requests(j,a.job,rev)
+  mark('WAITING_FOR_MUSE_IMAGES',request_sha256=sig)
+  print(d['status'],sig);return
+ if a.op=='accept-images' and d['status']=='WAITING_FOR_MUSE_IMAGES':
+  images.need(images.digest(j/'image_requests.json')==d['request_sha256'],'Resubmit changed request')
+  mark('IMAGES_READY',manifest_sha256=images.verify(j,a.job,rev))
+  print(d['status']);return
+ if a.op=='render':
+  if d['status']!='IMAGES_READY':p.error('Need accepted MUSE images first')
+  images.need(images.digest(j/'image_requests.json')==d['request_sha256'] and images.verify(j,a.job,rev)==d['manifest_sha256'],'Images changed')
+ elif a.op not in ('voice','words') or d['status']!='PREP':p.error('Read status. No duplicate operation allowed.')
  os.chdir(j)
  def run(*args):sp.run(list(map(str,args)),check=True,env=settings())
  def py(file,*args):run(PY,'-B','-X','utf8',scripts/(file+'.py'),*args)

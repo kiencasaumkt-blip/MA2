@@ -1,7 +1,7 @@
 {
   "name": "MA2",
-  "version": "1.0",
-  "renderer": "Animation Affiliate 6.2",
+  "version": "2.0 (muse)",
+  "renderer": "Animation Affiliate 6.3",
   "mode": "DRIVE_ONLY",
   "modules": [
     "muse/00_pham-vi.md",
@@ -18,6 +18,10 @@
     "muse/lich-su-tin.md",
     "templates/Humanizer.txt",
     "templates/ca.json",
-    "remote/AGENTS.md"
-  ]
+    "remote/AGENTS.md",
+    "muse/09_muse-images.md",
+    "templates/image_requests.json",
+    "templates/image_manifest.json"
+  ],
+  "image_provider": "MUSE_CURRENT_CHAT"
 }
