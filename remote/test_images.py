@@ -26,6 +26,23 @@ with tempfile.TemporaryDirectory(dir=P(__file__).resolve().parents[1]) as folder
   if alpha:im.putpixel((0,0),(0,0,0,0))
   im.save(f);a['sha256']=images.digest(f);write('image_manifest.json',m)
   if not alpha:call('accept-images',False)
+ import drive_bridge as bridge
+ rootdir=P(folder)/'Drive';rootdir.mkdir()
+ (rootdir/'MA2_DRIVE.json').write_text(json.dumps(dict(folder_id='root',nonce='test')))
+ target=P(bridge.exchange(j,rootdir,'publish'))
+ call('accept-images',False)
+ (target/'accepted').mkdir()
+ (target/'accepted/OBJ01.png').write_bytes(f.read_bytes())
+ ready=dict(job='DEMO',revision='r01',request_sha256=m['request_sha256'],root_id='root',folder_id='folder',assets=[dict(id='OBJ01',drive_id='fixture',bytes=f.stat().st_size)])
+ (target/'READY.json').write_text(json.dumps(ready))
+ bridge.exchange(j,rootdir,'receive')
+ assert (target/'RECEIVED.json').is_file()
+ a['source']='wrong';write('image_manifest.json',m);call('accept-images',False)
+ a['source']='fixture'
+ for size in (5,1024):
+  Image.new('RGBA',(size,size),'white').save(f)
+  a['sha256']=images.digest(f);write('image_manifest.json',m);call('accept-images',False)
+ f.write_bytes((target/'accepted/OBJ01.png').read_bytes());a['sha256']=images.digest(f)
  m['revision']='r02';write('image_manifest.json',m);call('accept-images',False)
  m['revision']='r01';write('image_manifest.json',m)
  v.write_bytes(b'changed');call('accept-images',False);v.write_bytes(b'fixture')

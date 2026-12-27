@@ -1,0 +1,14 @@
+{
+  "job": "DEMO",
+  "revision": "r01",
+  "request_sha256": "REPLACE",
+  "root_id": "REPLACE",
+  "folder_id": "REPLACE",
+  "assets": [
+    {
+      "id": "OBJ01",
+      "drive_id": "REPLACE",
+      "bytes": 0
+    }
+  ]
+}

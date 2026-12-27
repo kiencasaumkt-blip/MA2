@@ -63,6 +63,7 @@ def install():
  run(PY,SKILL/'scripts/setup.py',ROOT/'engine','--prepare')
  run(ROOT/'engine/node_modules/.bin/seek2mp4.cmd','setup','--json')
  (ROOT/'renderer/AGENTS.md').write_text((BASE/'remote/AGENTS.md').read_text('utf-8-sig'),'utf8')
+ shutil.copyfile(BASE/'remote/drive_bridge.py',ROOT/'drive_bridge.py')
  shutil.copyfile(BASE/'remote/images.py',ROOT/'images.py')
  shutil.copyfile(BASE/'remote/job.py',ROOT/'job.py')
  shutil.copyfile(BASE/'remote/setup.py',ROOT/'setup.py')

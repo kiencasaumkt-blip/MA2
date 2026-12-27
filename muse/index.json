@@ -21,7 +21,11 @@
     "remote/AGENTS.md",
     "muse/09_muse-images.md",
     "templates/image_requests.json",
-    "templates/image_manifest.json"
+    "templates/image_manifest.json",
+    "muse/10_drive-art.md",
+    "muse/11_art-library.md",
+    "templates/READY.json"
   ],
-  "image_provider": "MUSE_CURRENT_CHAT"
+  "image_provider": "MUSE_CURRENT_CHAT",
+  "transfer": "DRIVE_ONLY"
 }

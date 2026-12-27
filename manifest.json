@@ -2,8 +2,8 @@
   "name": "MA2 2.0 (muse)",
   "files": {
     "AGENTS.md": {
-      "bytes": 7348,
-      "sha256": "0dc204029888b431f23bb37740968d2a536d9ad8f57e86ef00b20f0da086702c"
+      "bytes": 15832,
+      "sha256": "cec7f4f0f1dc2de0e64d0263b8c5d75d20f0d9522d1a384fd6dd248cb1a553d3"
     },
     "Animation Affiliate 6.2.zip": {
       "bytes": 6165890,
@@ -26,8 +26,8 @@
       "sha256": "addb1e2fa2f37bf42110a18df7e2406f3c1ee89ae0f24b21e266b627cb71603f"
     },
     "muse/03_remote.md": {
-      "bytes": 2438,
-      "sha256": "b9fed3a0ec5e936aa71c6ed09565e899c68c90660be6ae45dbbb4444dc75dfc6"
+      "bytes": 2139,
+      "sha256": "5f22c0ae63ae587ba6b5c1c1460452c48d77bc0d44a6c51243da52ffdce18c73"
     },
     "muse/04_humanizer.md": {
       "bytes": 1114,
@@ -54,24 +54,24 @@
       "sha256": "b2197b929fff9105e0a32804827ea72093ec8caeef24bab3b3b920a2d3ac92fa"
     },
     "muse/index.json": {
-      "bytes": 687,
-      "sha256": "1bfe4d3743568be1004c823d9f3f6b8d2c0e025b426f14f94790dcc2e664f0c6"
+      "bytes": 800,
+      "sha256": "3d9129fb4c6a4a2e17c551a2b9d262663fe18ad780afc14fe47b70376f640810"
     },
     "muse/lich-su-tin.md": {
       "bytes": 1408,
       "sha256": "50e7a3b9b8dc009ca469a07859dce10cd0e5df802eb67db9be3508f1519f681a"
     },
     "MUSE.md": {
-      "bytes": 49013,
-      "sha256": "68e6d4f7b664378cadcdf36b6c3af3c993afadcf699431dac000d0e7d574b583"
+      "bytes": 181135,
+      "sha256": "623002caed93efed4d4f917167b43d7805030105952370b348770ed9b26abe68"
     },
     "README.md": {
-      "bytes": 12771,
-      "sha256": "d75946c77faac2f60c8a823bbb258273191580378226f1d09a90af09a53e1f60"
+      "bytes": 21255,
+      "sha256": "f541956887d86184f17fcb31a9d1b216ff6aa2ad04167d4e1fbf55e821e730f0"
     },
     "remote/AGENTS.md": {
-      "bytes": 11393,
-      "sha256": "88602fa66a13d7bf52633b1ef6544989640e636c91ec4c1147ac970e2ee26295"
+      "bytes": 19877,
+      "sha256": "b0e6c5b24d2806eca0fe3f9c102503f94b5ad78f6ac359c352deb2436e3ed4c9"
     },
     "remote/bootstrap.ps1": {
       "bytes": 1582,
@@ -82,16 +82,16 @@
       "sha256": "2fed2124bf1d47e54d8c864dc012a9371c88641c39e6bb37a29d99a894f27c66"
     },
     "remote/setup.py": {
-      "bytes": 4515,
-      "sha256": "c3dd401ec45b353e090d3961bd6333abf7ba2ea844cd54cf6c150adbd0752e50"
+      "bytes": 4586,
+      "sha256": "232db3a5ea63c61437ea322a50c9efdc05288b15b7034191dad63905af968b03"
     },
     "SETUP-MA2.cmd": {
       "bytes": 143,
       "sha256": "1fbc2f7fbcd3a2770582abfc32a39590e35c0241cdf2430bcfca8fb993706ca1"
     },
     "SKILL.md": {
-      "bytes": 8909,
-      "sha256": "c8090fdaacbea75818a611deed462dae7f8c1c84853104404a8c231858f0bc29"
+      "bytes": 17447,
+      "sha256": "2516e27a23cac0504997510e4fa03bb60675083b0cb9bf9438d3a6eec5a714fe"
     },
     "templates/ca.json": {
       "bytes": 748,
@@ -158,20 +158,20 @@
       "sha256": "e20abf98a820114134fc52cb5c29ada0675a32276388b27ef6b9b45715173f75"
     },
     "Animation Affiliate 6.3.zip": {
-      "bytes": 6169755,
-      "sha256": "b81444b5ef56c8f145e2679a5988f82355834ab5e47bec8ef01b621a8d58b84a"
+      "bytes": 6173023,
+      "sha256": "ffc398da5ffb10188fa882bf9c06f09496c8fc79d7f3041a25b8899016894422"
     },
     "muse/09_muse-images.md": {
-      "bytes": 7077,
-      "sha256": "8e462c99ec0aaabd213b4ba826439ac228bf71b71af6a77221130082e416cf9a"
+      "bytes": 7121,
+      "sha256": "4dac2cffa8249b7b812a1531d8a3e046f11c8940b214c0977455ec1d985a32c8"
     },
     "remote/images.py": {
-      "bytes": 1902,
-      "sha256": "1bcb6d0067f723da4669b8d53c1bcfe00e1fe2f90b9d3edc401557846c82dc44"
+      "bytes": 2240,
+      "sha256": "a0d501a4e31744e03150d9d15807d409ca10ec46a06c4a6d3c43b7098f47620a"
     },
     "remote/test_images.py": {
-      "bytes": 2055,
-      "sha256": "94f4e8cf848677567551978f2568d4e25695ec7cfbb46110991de5e183289eca"
+      "bytes": 3044,
+      "sha256": "41220fa0ab87bc6bacfe28e22bb417dafe00f0edc4f5fefdf7ebef72ccc67d37"
     },
     "templates/image_manifest.json": {
       "bytes": 261,
@@ -180,6 +180,22 @@
     "templates/image_requests.json": {
       "bytes": 469,
       "sha256": "d62d2443654717709bc2235777fc98455aeca4c8d0623dd8e0184bed0193132a"
+    },
+    "muse/10_drive-art.md": {
+      "bytes": 8314,
+      "sha256": "9b34f5cdb99335b320a4a967b7b8417dc6e17d5a12fb8ee5111bbc91908b7308"
+    },
+    "muse/11_art-library.md": {
+      "bytes": 123882,
+      "sha256": "cba17d3e3de2f84b95d783de8db365e75647a8d9e0622bdb1cd3afc79670f794"
+    },
+    "remote/drive_bridge.py": {
+      "bytes": 2527,
+      "sha256": "62c1f0d122750a94f5c0258c1198c70971c138a551e6fc1cc87a4d3e6cb207e4"
+    },
+    "templates/READY.json": {
+      "bytes": 219,
+      "sha256": "1fe85d11ba2ada408f754919f8405ace69889d0ab3c5addf5c3ca4c26e641b3e"
     }
   }
 }

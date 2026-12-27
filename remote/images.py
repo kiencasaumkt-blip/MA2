@@ -24,10 +24,14 @@ def verify(j,job,rev):
  sha,ids=requests(j,job,rev)
  m=read(j/'image_manifest.json')
  need(m['job']==job and m['revision']==rev and m['request_sha256']==sha,'Wrong manifest')
+ receipt=read(j/'drive-inbox'/sha/'receipt.json')
+ need(receipt['job']==job and receipt['revision']==rev and receipt['request_sha256']==sha and receipt['folder_id'],'Drive receipt required')
  for row in m['assets']:
   k=row['id'];a=ids.pop(k.lower(),None)
   need(a and a['id']==k,'Unknown or repeated image '+k)
   need(row['origin'] in ['MUSE_CHAT','MUSE_LIBRARY','APPROVED_ORIGINAL'] and row['qc'] is True and row['source'] and row['rights'],'Missing provenance/QC '+k)
+  src=receipt['assets'][k]
+  need(src['drive_id']==row['source'] and digest(j/'drive-inbox'/sha/(k+'.png'))==src['sha256'],'Drive source changed')
   f=j/'media'/(k+'.png')
   need(f.resolve().parent==(j/'media').resolve() and f.is_file() and digest(f)==row['sha256'],'Missing/changed '+k)
   with Image.open(f) as im:
